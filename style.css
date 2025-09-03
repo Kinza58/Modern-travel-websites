@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fdfdfd;
+    line-height: 1.6;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.8);
+    padding: 15px 40px;
+    z-index: 1000;
+    color: #fdfdfd;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+.logo span{
+    color:#ff5722;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+.navbar ul a{
+    color: #fff;
+    margin: 0px 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar ul a:hover{
+    color:#ff5722;
+}
+.menu-toggle{
+    display: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+/*hero*/
+.hero{
+    background: url("assets/home-bg.png") center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: #fff;
+}
+.hero-content{
+    z-index: 2;
+}
+.hero h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+.hero p{
+    margin-bottom: 20px;
+}
+.btn{
+    text-decoration: none;
+    background-color: #ff5722;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.btn:hover{
+    background: #e64a19;
+}
+.hero-slider{
+    position: absolute;
+    bottom: 20px;
+    display: flex;
+    gap : 15px;
+}
+.hero-slider img{
+    width: 80px;
+    border-radius: 10px;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero-slider img:hover{
+    opacity: 1;
+    transform: scale(1.05);
+}
+/* Sections */
+section { padding: 80px 40px; text-align: center; }
+h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+h2::after {
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: #ff5722;
+  display: block;
+  margin: 10px auto;
+}
+/*Destination*/
+.dest-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+.dest-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+}
+.dest-card img {
+     width: 100%;
+}
+.dest-card:hover { 
+    transform: translateY(-5px); 
+}
+/*join us */
+.join {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 60px 40px;
+  background: #fff;
+}
+.join-content{
+    flex:1 1 400px;
+    text-align: left;
+}
+.join-content h2{
+    margin-bottom: 15px;
+}
+.join-content p{
+    margin-bottom: 20px;
+    color: #555;
+    max-width: 500px;
+}
+.join-content img{
+    flex: 1 1 350px;
+    display: flex;
+    justify-content: center;
+}
+.join img{
+    width: 100%;
+    max-width: 400px;
+}
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+.gallery-grid img:hover {
+     transform: scale(1.05); 
+}
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+.test-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.test-card .quote { width: 40px; }
+.test-card p { margin: 15px 0; font-style: italic; }
+.test-card .profile {
+  width: 60px;
+  border-radius: 50%;
+}
+.test-card h4 { margin-top: 10px; }
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar ul { 
+    display: none; 
+    flex-direction: column; 
+    background: #222; 
+    position: absolute; 
+    top: 60px; 
+    right: 0; 
+    width: 200px; 
+}
+  .navbar ul.show { 
+    display: flex; 
+}
+  .menu-toggle { 
+    display: block; 
+}
+  .join { 
+    flex-direction: column; 
+    text-align: center; 
+}
+  .join-content { 
+    text-align: center; 
+}
+  .join-content {
+    text-align: center;
+  }
+}
+
